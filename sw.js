@@ -1,6 +1,6 @@
 // 앱 화면 파일을 폰에 보관해서, 인터넷이 없어도 앱이 열리게 한다.
 // 파일을 고친 뒤 배포할 때는 VERSION 숫자를 올려 주세요.
-const VERSION = 'dh-v1';
+const VERSION = 'dh-v2';
 const FILES = [
   './',
   './index.html',
